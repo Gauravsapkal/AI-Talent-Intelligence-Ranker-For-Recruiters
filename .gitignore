@@ -1,0 +1,61 @@
+# Python
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+
+venv/
+env/
+.venv/
+
+# IDE
+
+.vscode/
+.idea/
+
+# OS
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+*.log
+
+# Outputs
+
+output/*.csv
+output/*.json
+
+# Model Cache
+
+.cache/
+huggingface/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# Build
+
+dist/
+build/
+
+# Secrets
+
+.env
+.env.local
+
+# Dataset
+data/candidates.jsonl
+data/*.jsonl
+data/*.gz
+
+# Output files
+output/*.csv
+
+# Virtual environment
+venv/
